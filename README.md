@@ -24,6 +24,7 @@ It gives your most advanced AI better domain data, so it can research domains in
 | Tool | What it does |
 |---|---|
 | `nrds` | Search newly registered domains, or browse one TLD |
+| `new_website_list` | Find websites that recently went live on newly registered domains, by description or by filters |
 | `expired` | Search domains in the deletion cycle: expired, in redemption, or pending delete |
 | `deleted` | Search dropped domains, as of the latest data update (confirm availability before registering) |
 | `aged` | Search registered domains with a long history |
