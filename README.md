@@ -28,7 +28,7 @@ It gives your most advanced AI better domain data, so it can research domains in
 | `expired` | Search domains in the deletion cycle: expired, in redemption, or pending delete |
 | `deleted` | Search dropped domains, as of the latest data update (confirm availability before registering) |
 | `aged` | Search registered domains with a long history |
-| `active` | Search currently registered gTLD domains |
+| `active` | Search currently registered domains across gTLDs and ccTLDs |
 | `market` | Search registered domains carrying marketplace listing data |
 | `available` | Confirm one domain's registrability and price |
 | `bulk_available` | Registration status for a batch of domains in one call |
@@ -36,7 +36,7 @@ It gives your most advanced AI better domain data, so it can research domains in
 | `tld_check` | Check how a prefix is registered across the core TLDs |
 | `whois` | WHOIS/RDAP registration data: registrar, dates, status, nameservers |
 | `dns` | Resolve a domain's DNS records |
-| `ns_reverse` | List the gTLD domains hosted on one nameserver |
+| `ns_reverse` | List the domains hosted on a nameserver, gTLDs and ccTLDs, or on up to 10 nameservers at once on higher plans |
 | `domain_changes` | Recent registration and status changes to premium .com names |
 | `ip_lookup` | Resolve an IP or hostname to its network operator and approximate location |
 | `registrar` | Look up ICANN-accredited registrars by name, alias or IANA ID |
