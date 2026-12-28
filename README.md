@@ -8,7 +8,7 @@ It is a stdio transport for the hosted DomainKits MCP endpoint, written in TypeS
 
 It gives your most advanced AI better domain data, so it can research domains in depth. Your AI can analyze one domain, or a group of domains, from several technical angles:
 
-- **Lifecycle**: [newly registered domains](https://github.com/ABTdomain/newly-registered-domains), [expired domains](https://github.com/ABTdomain/expired-domains), and deleted, aged, active and for-sale domains
+- **Lifecycle**: [newly registered domains](https://domainkits.com/search/nrds), [expired domains](https://domainkits.com/search/expired), and deleted, aged, active and for-sale domains
 - **Registration**: WHOIS data, the registrar, and what each EPP status code means
 - **DNS and hosting**: DNS records, the network behind an IP, and other domains on the same nameserver
 - **Footprint**: the same name across TLDs, and typosquat variants around a brand
@@ -106,14 +106,14 @@ No tool returns domain registrant personal data. `registrar` returns ICANN-publi
 <a href="https://www.youtube.com/watch?v=zHJOUzDx6eM">▶ Watch on YouTube: Feed Your AI Domain Data with DomainKits MCP</a>
 </p>
 
-### [Newly registered domains](https://github.com/ABTdomain/newly-registered-domains)
+### [Newly registered domains](https://domainkits.com/search/nrds)
 
 <p align="center">
 <a href="https://www.youtube.com/watch?v=_9kJQAIkxlI"><img src="https://img.youtube.com/vi/_9kJQAIkxlI/maxresdefault.jpg" alt="Video: How to investigate newly registered domains with AI using the DomainKits MCP server" width="640"></a><br>
 <a href="https://www.youtube.com/watch?v=_9kJQAIkxlI">▶ Watch on YouTube: How to Investigate Newly Registered Domains With AI</a>
 </p>
 
-### [Expired domains](https://github.com/ABTdomain/expired-domains)
+### [Expired domains](https://domainkits.com/search/expired)
 
 <p align="center">
 <a href="https://www.youtube.com/watch?v=aOL1TiX0SuU"><img src="https://img.youtube.com/vi/aOL1TiX0SuU/maxresdefault.jpg" alt="Video: Find a great .com before it drops with the DomainKits MCP server" width="640"></a><br>
@@ -122,10 +122,9 @@ No tool returns domain registrant personal data. `registrar` returns ICANN-publi
 
 ## Related
 
-- [ABTdomain/domainkits-mcp](https://github.com/ABTdomain/domainkits-mcp): the same server over HTTP, for clients that support remote MCP
-- [ABTdomain/domainkits-skills](https://github.com/ABTdomain/domainkits-skills): agent skills that run on DomainKits MCP
-- [ABTdomain/domainkits-cli](https://github.com/ABTdomain/domainkits-cli): command-line client for the DomainKits domain data API
-- [ABTdomain/domainkits-sdk-py](https://github.com/ABTdomain/domainkits-sdk-py): Python client for the DomainKits domain data API
+- [domainkits/domainkits-mcp](https://github.com/domainkits/domainkits-mcp): the same server over HTTP, for clients that support remote MCP
+- [DomainKits Skills](https://domainkits.com/skills): agent skills that run on DomainKits MCP
+- [domainkits on PyPI](https://pypi.org/project/domainkits/): Python client for the DomainKits domain data API
 
 ## Resources
 
